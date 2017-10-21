@@ -180,5 +180,23 @@ Desejo receber novidades e informações sobre o conteúdo deste site. </td>
     </tr>
   </table>
 </form>
+<h2>JavaScript Alert</h2>
+
+<button onclick="myFunction()">Salvar</button>
+
+<script>
+function myFunction() {
+    alert("com sucesso!");
+}
+</script>
+<p>Click the button to display a confirm box.</p>
+
+<button onclick="myFunction()">Excluir</button>
+
+<script>
+function myFunction() {
+    confirm("Tem certeza que deseja excluir?");
+}
+</script>
 </body>
 </html>
